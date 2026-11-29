@@ -1,6 +1,6 @@
 # Pemetaan Pemilih — laporan
 
-_diperbarui 2026-11-28 10:29_
+_diperbarui 2026-11-29 10:26_
 
 - **tingkat**: -
 - **baris**: 17
